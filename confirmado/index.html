@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conta confirmada · ZELO</title>
+<style>
+  :root { --ink:#07061a; --electric:#2a14ff; --lime:#d4ff00; }
+  * { box-sizing: border-box; margin: 0; }
+  body { min-height: 100vh; display: grid; place-items: center; background: var(--electric); color: #fff; font-family: "Segoe UI", system-ui, sans-serif; padding: 24px; }
+  main { text-align: center; max-width: 520px; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+  h1 { font-size: clamp(30px, 6vw, 46px); letter-spacing: -0.03em; line-height: 1.1; }
+  h1 span { display: inline-block; background: #fff; color: var(--ink); border-radius: 999px; padding: 0 18px; }
+  p { font-size: 17px; color: rgba(255,255,255,.85); line-height: 1.5; }
+  .steps { background: var(--ink); border-radius: 22px; padding: 18px 22px; text-align: left; width: 100%; }
+  .steps li { margin: 6px 0 6px 18px; color: #f5f5ff; }
+  b { color: var(--lime); }
+  .err { display: none; background: #ff4d6d; border-radius: 16px; padding: 12px 16px; }
+</style>
+</head>
+<body>
+<main>
+  <svg width="140" height="140" viewBox="0 0 120 120" aria-hidden="true">
+    <path d="M27 66c-9 4-13 16-9 27 6-1 12-6 14-13zM93 66c9 4 13 16 9 27-6-1-12-6-14-13z" fill="#a8c900"/>
+    <path d="M33 30 29 12l17 11c4-1 9-2 14-2s10 1 14 2l17-11-4 18c7 8 10 18 10 29 0 25-17 45-37 45S23 84 23 59c0-11 3-21 10-29z" fill="#d4ff00"/>
+    <path d="M60 58c14 0 22 10 22 24 0 12-9 20-22 20s-22-8-22-20c0-14 8-24 22-24z" fill="#f2ffbf"/>
+    <circle cx="45" cy="47" r="13" fill="#fff"/><circle cx="75" cy="47" r="13" fill="#fff"/>
+    <path d="M37 49q8-8 16 0M67 49q8-8 16 0" fill="none" stroke="#07061a" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M56 58h8l-4 7z" fill="#ff9f1c"/><path d="M48 103h8l-2 5h-4zM64 103h8l-2 5h-4z" fill="#ff9f1c"/>
+  </svg>
+  <h1>Conta <span>confirmada</span></h1>
+  <p class="ok">Já está! A tua conta ZELO está pronta.</p>
+  <div class="err" id="err">Este link já foi usado ou expirou. Se já confirmaste antes, é só entrar no ZELO com o teu e-mail e palavra-passe.</div>
+  <ol class="steps">
+    <li>Volta à app <b>ZELO</b> no teu computador.</li>
+    <li>Escolhe <b>Entrar</b>.</li>
+    <li>Usa o mesmo e-mail e palavra-passe com que criaste a conta.</li>
+  </ol>
+  <p style="font-size:14px">Podes fechar esta página.</p>
+</main>
+<script>
+  if (/error/.test(location.hash + location.search)) { document.getElementById("err").style.display = "block"; document.querySelector(".ok").style.display = "none"; }
+  if (location.hash) history.replaceState(null, "", location.pathname);
+</script>
+</body>
+</html>
