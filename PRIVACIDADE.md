@@ -1,0 +1,47 @@
+# Política de privacidade do ZELO
+
+Última atualização: 1 de dezembro de 2026.
+
+O ZELO é uma app gratuita de estudo para Windows, feita por um estudante para estudantes. Esta política explica, em linguagem simples, que dados existem, onde ficam e que direitos tens. Aplica-se o RGPD (em Portugal, com a Lei n.º 58/2019) e, no Brasil, a LGPD.
+
+## O essencial
+- **Por defeito, quase tudo fica no teu computador.** A IA (Sócrates) corre no próprio PC: as tuas perguntas e fotos não saem dele.
+- **Não há publicidade, não vendemos dados e não há rastreio** de utilização (sem telemetria).
+- **Podes exportar e apagar os teus dados** a qualquer momento, nas Definições da app.
+
+## Que dados existem
+| Onde | O quê | Quando |
+|---|---|---|
+| No teu PC | Progresso (ouro, chama, conquistas, sessões de foco), plano da semana, testes, conversas com o Sócrates, designs, definições | Sempre que usas a app |
+| No teu PC (Gestor de Credenciais do Windows) | Chave de API de uma IA na nuvem, se escolheres uma | Só se a colares nas Definições |
+| Na nuvem (Supabase) | Nome, e-mail, palavra-passe (cifrada pela Supabase), confirmação de idade/autorização, progresso e até 12 conversas recentes **sem imagens** | Só se criares uma conta na nuvem |
+
+Os **perfis locais** não enviam nada para a internet.
+
+## Onde ficam os dados da nuvem
+As contas são geridas pela Supabase. Neste momento, os servidores ficam em São Paulo (Brasil); os alunos de Portugal vão passar para um servidor na União Europeia. Cada conta só consegue ler a própria informação (segurança ao nível da linha na base de dados), e o servidor recusa pontuações forjadas.
+
+## Inteligência artificial
+- **IA neste PC (Ollama), opção predefinida:** nada é enviado para fora do computador.
+- **IA na nuvem (NVIDIA, Google Gemini, Groq, OpenRouter ou outro servidor):** só se a escolheres. Nesse caso, as mensagens e imagens que enviares vão para esse fornecedor, segundo as regras dele.
+- A app deteta no próprio PC sinais de que alguém pode estar em perigo e mostra contactos de ajuda. Essa deteção não guarda nem envia nada.
+
+## Menores
+Para criar uma conta na nuvem, é preciso ter **13 anos ou mais em Portugal** (12 no Brasil) ou ter autorização do encarregado de educação (no Brasil, do responsável). A app pede esta confirmação no registo. Quem não quiser conta pode usar um perfil local.
+
+## Os teus direitos
+- **Acesso e portabilidade:** Definições → Privacidade e dados → Exportar os meus dados (ficheiro JSON).
+- **Apagamento:** Definições → Privacidade e dados → Apagar a minha conta (apaga a conta, o progresso e as conversas na nuvem e neste PC).
+- **Retificação:** podes alterar o nome e os dados escolares na própria app.
+- **Queixa:** em Portugal, à Comissão Nacional de Proteção de Dados (CNPD); no Brasil, à Autoridade Nacional de Proteção de Dados (ANPD).
+
+## Durante quanto tempo
+- Conta na nuvem: até a apagares.
+- Dados locais: até apagares o perfil ou desinstalares a app.
+- Pasta de recuperação da limpeza de turno: 24 horas, depois apaga-se sozinha.
+
+## Contacto
+Para dúvidas ou pedidos sobre privacidade, abre um pedido em https://github.com/novakzx/zelo-releases/issues.
+
+## Alterações
+Se esta política mudar, a data acima é atualizada e a nova versão fica publicada neste endereço.
