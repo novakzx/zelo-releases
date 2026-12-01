@@ -19,7 +19,7 @@ O ZELO é uma app gratuita de estudo para Windows, feita por um estudante para e
 Os **perfis locais** não enviam nada para a internet.
 
 ## Onde ficam os dados da nuvem
-As contas são geridas pela Supabase. Neste momento, os servidores ficam em São Paulo (Brasil); os alunos de Portugal vão passar para um servidor na União Europeia. Cada conta só consegue ler a própria informação (segurança ao nível da linha na base de dados), e o servidor recusa pontuações forjadas.
+As contas são geridas pela Supabase. **Os alunos de Portugal ficam num servidor em Paris (União Europeia)**, e os dados não saem da UE. Os alunos do Brasil ficam num servidor em São Paulo. Cada conta só consegue ler a própria informação (segurança ao nível da linha na base de dados), e o servidor recusa pontuações forjadas.
 
 ## Inteligência artificial
 - **IA neste PC (Ollama), opção predefinida:** nada é enviado para fora do computador.
