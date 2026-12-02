@@ -1,6 +1,6 @@
 # Política de privacidade do ZELO
 
-Última atualização: 2 de dezembro de 2026.
+Última atualização: 3 de dezembro de 2026.
 
 O ZELO é uma app gratuita de estudo para Windows, feita por um estudante para estudantes. Esta política explica, em linguagem simples, que dados existem, onde ficam e que direitos tens. Aplica-se o RGPD (em Portugal, com a Lei n.º 58/2019) e, no Brasil, a LGPD.
 
@@ -17,6 +17,9 @@ O ZELO é uma app gratuita de estudo para Windows, feita por um estudante para e
 | Na nuvem (Supabase) | Nome, e-mail, palavra-passe (cifrada pela Supabase), confirmação de idade/autorização, progresso e até 12 conversas recentes **sem imagens** | Só se criares uma conta na nuvem |
 
 Os **perfis locais** não enviam nada para a internet. Exceções que não levam dados teus: as fontes do Estúdio vêm do Google Fonts, a pesquisa de imagens gratuitas vai ao Openverse (só o termo que escreves) , os ícones vêm do Iconify, a pesquisa de livros vai ao Gutendex e o Quiz ao vivo usa a Supabase para ligar os jogadores da sala (nome, avatar e respostas passam em tempo real e não ficam guardados).
+
+## Formulário de contacto
+O site de apresentação tem um formulário para escolas, professores e alunos. Se o usares, guardamos o nome, o e-mail, a escola (opcional), o teu perfil e a mensagem, **só para te responder**, num servidor na União Europeia. Só nós conseguimos ler estas mensagens (o site apenas consegue enviá-las, nunca lê-las). Apagamos o pedido a teu pedido ou quando já não for preciso. Para pedir a eliminação, escreve-nos pelo formulário ou em https://github.com/novakzx/zelo-releases/issues, sem dados pessoais.
 
 ## Turmas
 Se entrares numa turma (só com conta na nuvem), a turma vê o **nome curto e o avatar** que escolheres, o que publicares no mural e no clube de leitura e os teus pontos da semana (minutos de foco, pontos do quiz, páginas lidas, respostas escolhidas). O professor que criou a turma pode esconder ou apagar publicações e tirar alunos. O torneio entre turmas mostra só o nome de cada turma e o total, nunca nomes de alunos. Tudo isto é apagado se saíres da turma, se o professor a apagar ou se apagares a conta.
