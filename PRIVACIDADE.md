@@ -1,8 +1,8 @@
 # Política de privacidade do ZELO
 
-Última atualização: 3 de dezembro de 2026.
+Última atualização: 4 de dezembro de 2026.
 
-O ZELO é uma app gratuita de estudo para Windows, feita por um estudante para estudantes. Esta política explica, em linguagem simples, que dados existem, onde ficam e que direitos tens. Aplica-se o RGPD (em Portugal, com a Lei n.º 58/2019) e, no Brasil, a LGPD.
+O ZELO é uma app gratuita de estudo para Windows, feita por um estudante para estudantes. Esta política explica, em linguagem simples, que dados existem, onde ficam e que direitos tens. Aplica-se o RGPD e, em Portugal, a Lei n.º 58/2019. O ZELO está, por agora, disponível apenas em Portugal.
 
 ## O essencial
 - **Por defeito, quase tudo fica no teu computador.** A IA (Sócrates) corre no próprio PC: as tuas perguntas e fotos não saem dele.
@@ -27,8 +27,13 @@ Se entrares numa turma (só com conta na nuvem), a turma vê o **nome curto e o 
 ## Jogos de outros sites
 Os jogos famosos da Arena abrem os sites oficiais (Poki, CrazyGames, Mojang e outros) no navegador do ZELO. Esses sites têm anúncios e pedem consentimento para cookies segundo as regras deles; o ZELO não lhes envia dados teus.
 
+## Serviços que tratam dados por nós
+- **Supabase** (contas, progresso e turmas): servidor em Paris, UE.
+- **Vercel** (alojamento do site de apresentação e do formulário de contacto): rede global; recebe o endereço IP de quem visita o site, como qualquer alojamento.
+- **GitHub** (distribuição do instalador e desta política): recebe o endereço IP de quem descarrega.
+
 ## Onde ficam os dados da nuvem
-As contas são geridas pela Supabase. **Os alunos de Portugal ficam num servidor em Paris (União Europeia)**, e os dados não saem da UE. Os alunos do Brasil ficam num servidor em São Paulo. Cada conta só consegue ler a própria informação (segurança ao nível da linha na base de dados), e o servidor recusa pontuações forjadas.
+As contas são geridas pela Supabase. **Os dados ficam num servidor em Paris (União Europeia)** e não saem da UE. Cada conta só consegue ler a própria informação (segurança ao nível da linha na base de dados), e o servidor recusa pontuações forjadas.
 
 ## Inteligência artificial
 - **IA neste PC (Ollama), opção predefinida:** nada é enviado para fora do computador.
@@ -37,13 +42,13 @@ As contas são geridas pela Supabase. **Os alunos de Portugal ficam num servidor
 - A app deteta no próprio PC sinais de que alguém pode estar em perigo e mostra contactos de ajuda. Essa deteção não guarda nem envia nada.
 
 ## Menores
-Para criar uma conta na nuvem, é preciso ter **13 anos ou mais em Portugal** (12 no Brasil) ou ter autorização do encarregado de educação (no Brasil, do responsável). A app pede esta confirmação no registo. Quem não quiser conta pode usar um perfil local.
+Para criar uma conta na nuvem, é preciso ter **13 anos ou mais** ou ter autorização do encarregado de educação. A app pede esta confirmação no registo. Quem não quiser conta pode usar um perfil local.
 
 ## Os teus direitos
 - **Acesso e portabilidade:** Definições → Privacidade e dados → Exportar os meus dados (ficheiro JSON).
 - **Apagamento:** Definições → Privacidade e dados → Apagar a minha conta (apaga a conta, o progresso e as conversas na nuvem e neste PC).
 - **Retificação:** podes alterar o nome e os dados escolares na própria app.
-- **Queixa:** em Portugal, à Comissão Nacional de Proteção de Dados (CNPD); no Brasil, à Autoridade Nacional de Proteção de Dados (ANPD).
+- **Queixa:** à Comissão Nacional de Proteção de Dados (CNPD).
 
 ## Durante quanto tempo
 - Conta na nuvem: até a apagares.
