@@ -1,6 +1,6 @@
 # Política de privacidade do ZELO
 
-Última atualização: 1 de dezembro de 2026.
+Última atualização: 2 de dezembro de 2026.
 
 O ZELO é uma app gratuita de estudo para Windows, feita por um estudante para estudantes. Esta política explica, em linguagem simples, que dados existem, onde ficam e que direitos tens. Aplica-se o RGPD (em Portugal, com a Lei n.º 58/2019) e, no Brasil, a LGPD.
 
@@ -16,7 +16,13 @@ O ZELO é uma app gratuita de estudo para Windows, feita por um estudante para e
 | No teu PC (Gestor de Credenciais do Windows) | Chave de API de uma IA na nuvem, se escolheres uma | Só se a colares nas Definições |
 | Na nuvem (Supabase) | Nome, e-mail, palavra-passe (cifrada pela Supabase), confirmação de idade/autorização, progresso e até 12 conversas recentes **sem imagens** | Só se criares uma conta na nuvem |
 
-Os **perfis locais** não enviam nada para a internet. Exceções que não levam dados teus: as fontes do Estúdio vêm do Google Fonts, a pesquisa de imagens gratuitas vai ao Openverse (só o termo que escreves) e o Quiz ao vivo usa a Supabase para ligar os jogadores da sala (nome, avatar e respostas passam em tempo real e não ficam guardados).
+Os **perfis locais** não enviam nada para a internet. Exceções que não levam dados teus: as fontes do Estúdio vêm do Google Fonts, a pesquisa de imagens gratuitas vai ao Openverse (só o termo que escreves) , os ícones vêm do Iconify, a pesquisa de livros vai ao Gutendex e o Quiz ao vivo usa a Supabase para ligar os jogadores da sala (nome, avatar e respostas passam em tempo real e não ficam guardados).
+
+## Turmas
+Se entrares numa turma (só com conta na nuvem), a turma vê o **nome curto e o avatar** que escolheres, o que publicares no mural e no clube de leitura e os teus pontos da semana (minutos de foco, pontos do quiz, páginas lidas, respostas escolhidas). O professor que criou a turma pode esconder ou apagar publicações e tirar alunos. O torneio entre turmas mostra só o nome de cada turma e o total, nunca nomes de alunos. Tudo isto é apagado se saíres da turma, se o professor a apagar ou se apagares a conta.
+
+## Jogos de outros sites
+Os jogos famosos da Arena abrem os sites oficiais (Poki, CrazyGames, Mojang e outros) no navegador do ZELO. Esses sites têm anúncios e pedem consentimento para cookies segundo as regras deles; o ZELO não lhes envia dados teus.
 
 ## Onde ficam os dados da nuvem
 As contas são geridas pela Supabase. **Os alunos de Portugal ficam num servidor em Paris (União Europeia)**, e os dados não saem da UE. Os alunos do Brasil ficam num servidor em São Paulo. Cada conta só consegue ler a própria informação (segurança ao nível da linha na base de dados), e o servidor recusa pontuações forjadas.
