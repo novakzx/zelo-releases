@@ -12,11 +12,11 @@ O ZELO é uma app gratuita de estudo para Windows, feita por um estudante para e
 ## Que dados existem
 | Onde | O quê | Quando |
 |---|---|---|
-| No teu PC | Progresso (ouro, chama, conquistas, sessões de foco), plano da semana, testes, conversas com o Sócrates, designs, definições | Sempre que usas a app |
+| No teu PC | Progresso (ouro, chama, conquistas, sessões de foco), plano da semana, testes, conversas com o Sócrates, **memória do Sócrates** (factos curtos sobre como aprendes), designs, mundos dos jogos, definições | Sempre que usas a app |
 | No teu PC (Gestor de Credenciais do Windows) | Chave de API de uma IA na nuvem, se escolheres uma | Só se a colares nas Definições |
 | Na nuvem (Supabase) | Nome, e-mail, palavra-passe (cifrada pela Supabase), confirmação de idade/autorização, progresso e até 12 conversas recentes **sem imagens** | Só se criares uma conta na nuvem |
 
-Os **perfis locais** não enviam nada para a internet.
+Os **perfis locais** não enviam nada para a internet. Exceções que não levam dados teus: as fontes do Estúdio vêm do Google Fonts, a pesquisa de imagens gratuitas vai ao Openverse (só o termo que escreves) e o Quiz ao vivo usa a Supabase para ligar os jogadores da sala (nome, avatar e respostas passam em tempo real e não ficam guardados).
 
 ## Onde ficam os dados da nuvem
 As contas são geridas pela Supabase. **Os alunos de Portugal ficam num servidor em Paris (União Europeia)**, e os dados não saem da UE. Os alunos do Brasil ficam num servidor em São Paulo. Cada conta só consegue ler a própria informação (segurança ao nível da linha na base de dados), e o servidor recusa pontuações forjadas.
@@ -24,6 +24,7 @@ As contas são geridas pela Supabase. **Os alunos de Portugal ficam num servidor
 ## Inteligência artificial
 - **IA neste PC (Ollama), opção predefinida:** nada é enviado para fora do computador.
 - **IA na nuvem (NVIDIA, Google Gemini, Groq, OpenRouter ou outro servidor):** só se a escolheres. Nesse caso, as mensagens e imagens que enviares vão para esse fornecedor, segundo as regras dele.
+- **Memória do Sócrates:** o tutor guarda até 30 frases curtas sobre dificuldades, interesses e forma de aprender, para adaptar as explicações. Fica **só no teu PC** (não vai para a nuvem), recusa contactos, moradas, saúde e documentos, e podes vê-la, apagá-la ou desligá-la nas Definições.
 - A app deteta no próprio PC sinais de que alguém pode estar em perigo e mostra contactos de ajuda. Essa deteção não guarda nem envia nada.
 
 ## Menores
